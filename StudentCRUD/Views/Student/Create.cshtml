@@ -1,0 +1,20 @@
+﻿@model StudentCRUD.Models.Student
+
+<h2>Create Student</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" /><br><br>
+    </div>
+    <div>
+        <label asp-for="Faculty"></label>
+        <input asp-for="Faculty" /><br><br>
+    </div>
+    <div>
+        <label asp-for="Age"></label>
+		<input asp-for="Age" /><br><br>
+    </div>
+    <button type="submit">Create</button>
+</form>
+

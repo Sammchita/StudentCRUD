@@ -1,0 +1,35 @@
+﻿# Build artifacts
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider files
+.idea/
+
+# ASP.NET temporary files
+*.dbmdl
+*.pdb
+*.cache
+*.log
+*.vspscc
+
+# Node modules (if used)
+node_modules/
+
+# Publish folder
+wwwroot/lib/
+
+# Resharper
+_ReSharper*/
+
+# Others
+*.db
+*.bak
+*.vscode/

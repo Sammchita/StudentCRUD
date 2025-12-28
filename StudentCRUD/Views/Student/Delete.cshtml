@@ -1,0 +1,23 @@
+﻿@model Student
+
+<h3>Are you sure you want to delete?</h3>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Delete</button>
+</form>
+// POST: /Student/Delete/1
+[HttpPost, ActionName("Delete")]
+[ValidateAntiForgeryToken]
+public async Task<IActionResult>
+    DeleteConfirmed(int id)
+    {
+    var student = await _context.Students.FindAsync(id);
+    if (student != null)
+    {
+    _context.Students.Remove(student);
+    await _context.SaveChangesAsync();
+    TempData["Message"] = "Deleted successfully!";
+    }
+    return RedirectToAction(nameof(Index));
+    }
